@@ -1,0 +1,8 @@
+build/
+bin/
+dist/
+*.exe
+*.test
+
+.DS_Store
+Thumbs.db
